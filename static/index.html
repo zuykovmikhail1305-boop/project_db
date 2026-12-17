@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Поток — личные финансы</title>
+  <link rel="icon" href="/logo.svg">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#overview"><img src="/logo.svg" alt="" width="37" height="37">Поток</a>
+      <nav aria-label="Разделы"></nav>
+      <details id="profile">
+        <summary><span class="avatar">АК</span> <span>Алексей</span><i data-icon="down"></i></summary>
+        <div class="menu">
+          <small>Демо-профиль</small>
+          <button data-action="export"><i data-icon="download"></i>Скачать CSV за месяц</button>
+          <button data-action="reset"><i data-icon="rotate"></i>Восстановить демоданные</button>
+        </div>
+      </details>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="toolbar">
+      <h1>Обзор</h1>
+      <div id="period">
+        <button data-action="prev" aria-label="Предыдущий месяц"><i data-icon="left"></i></button>
+        <button data-action="month" id="month"></button>
+        <button data-action="next" aria-label="Следующий месяц"><i data-icon="right"></i></button>
+      </div>
+      <button class="primary" data-action="new" id="add"><i data-icon="plus"></i>Добавить операцию</button>
+    </div>
+    <div id="content" aria-live="polite"></div>
+  </main>
+  <dialog aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status"></div>
+  <noscript>Для работы «Потока» включите JavaScript в браузере.</noscript>
+</body>
+</html>
